@@ -1,19 +1,19 @@
 {
-  "last_run": "2026-11-28T14:16:56.220Z",
+  "last_run": "2026-11-29T14:19:50.143Z",
   "last_verify": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "total": 700,
-    "changed": 5,
+    "changed": 1,
     "counts": {
-      "unknown": 191,
+      "unknown": 192,
       "opens-soon": 53,
-      "open": 110,
+      "open": 109,
       "closed": 346
     },
-    "seconds": 116
+    "seconds": 112
   },
   "last_discover": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "sources": {
       "linkedin": "blocked",
       "adzuna": false,
