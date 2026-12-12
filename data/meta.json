@@ -1,25 +1,25 @@
 {
-  "last_run": "2026-12-11T22:01:49.220Z",
+  "last_run": "2026-12-12T20:48:06.156Z",
   "last_verify": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "total": 718,
-    "changed": 5,
+    "changed": 3,
     "counts": {
-      "unknown": 188,
+      "unknown": 187,
       "opens-soon": 53,
-      "open": 100,
-      "closed": 377
+      "open": 99,
+      "closed": 379
     },
-    "seconds": 101
+    "seconds": 115
   },
   "last_discover": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "sources": {
       "linkedin": "blocked",
       "adzuna": false,
       "reed": false
     },
-    "candidates": 17,
+    "candidates": 3,
     "added": 0,
     "updated": 0,
     "skipped": 0
